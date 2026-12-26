@@ -1,0 +1,10 @@
+firma_adi,tasima_turu,konteyner_boyutu,anlasmalı_tasima_ucreti,beklenen_ek_ucret,beklenen_kdv_orani
+FirmaA,Deniz,40,600,100,20
+FirmaB,Deniz,40,600,100,20
+FirmaC,Deniz,40,600,100,20
+FirmaA,Kara,,15000,1500,20
+FirmaB,Kara,,16000,1500,20
+FirmaC,Kara,,15500,1800,20
+FirmaA,Hava,,12000,100,20
+FirmaB,Hava,,1800,400,20
+FirmaC,Hava,,2000,800,20

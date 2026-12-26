@@ -4,34 +4,66 @@
     "ozet": "Bu yazıda HTML kullanarak bir web sayfasının temel yapısını nasıl oluşturduğumu anlatıyorum.",
     "etiketler": ["HTML", "Web Geliştirme"],
     "link": "yazi2.html",
-    "tarih": "11-10-2026"
+    "tarih": "2026-10-11"
   },
   {
     "baslik": "section, article ve div: Hangisini ne zaman kullanırım?",
     "ozet": "Bu üç etiket içerikleri gruplamak için kullanılır. Ben de sayfamı düzenlerken aralarındaki farkı karıştırdım. Kendi blogumdan örneklerle öğrendiklerimi anlatıyorum.",
     "etiketler": ["HTML", "Öğrenme Notları"],
     "link": "etiketler.html",
-    "tarih": "13-10-2026"
+    "tarih": "2026-10-13"
   },
   {
     "baslik": "Sitemin İlk JavaScript’i: Filtre ve Arama",
     "ozet": "Yazılar sayfamda ziyaretçilerin ilgilendikleri konuları bulabilmesi için kategori filtreleri ve başlık araması ekledim. Bu yazıda, özelliğin blogumda nasıl çalıştığını öğrendiklerimle birlikte anlatıyorum.",
     "etiketler": ["JavaScript", "Öğrenme Notları"],
     "link": "yazi3.html",
-    "tarih": "19-10-2026"
+    "tarih": "2026-10-19"
   },
   {
     "baslik": "Blogum Telefonda ve Bilgisayarda Nasıl Görünüyor?",
     "ozet": "Bir YBS öğrencisi olarak blogumu farklı ekranlarda inceliyor, tasarımın her ikisinde de anlaşılır ve kullanışlı olmasına çalışıyorum.",
     "etiketler": ["CSS", "Responsive Tasarım", "Öğrenme Notları"],
     "link": "mobil-masaustu-karsilastirmasi.html",
-    "tarih": "15-10-2026"
+    "tarih": "2026-10-15"
   },
   {
     "baslik": "Web Geliştirme Yolculuğum",
     "ozet": "YBS 2. sınıfta kendime en uygun alanı bulmak adına başladığım bu serüvende HTML ve CSS ile ilk adımları atıyorum.",
     "etiketler": ["HTML", "CSS", "Web Geliştirme"],
     "link": "ilk-yazi.html",
-    "tarih": "11-10-2026"
+    "tarih": "2026-10-11"
+  },
+  {
+    "baslik": "Blog Projesinde Yapılan Değişikliklerin Yayınlanan Siteye Yansımaması Sorunu",
+    "ozet": "GitHub’a gönderdiğim değişikliklerin yayınlanan blog sitemde görünmemesi ve bazı yayınların açılmaması sorununu nasıl incelediğimi ve çözdüğümü anlatıyorum.",
+    "etiketler": ["Web Geliştirme"],
+    "link": "blog-yayinlama-sorunu.html",
+    "tarih": "2026-10-31"
+  },
+  {
+    "baslik": "Yayınlanan Blog Sürümünü Kontrol Etmek",
+    "ozet": "GitHub’a gönderdiğim değişiklikler yayınlanan sitede görünmeyince dosyaları ve Vercel yayınlarını kontrol ettim; çalışan site sürümünü inceleyerek blogumun tekrar açıldığını doğruladım.",
+    "etiketler": ["Web Geliştirme", "Öğrenme Notları"],
+    "link": "blog-yayinlama-sorunu.html",
+    "tarih": "2026-10-31",
+    "icerik": [
+      {
+        "baslik": "Karşılaştığım Sorun",
+        "metin": "Blog projem üzerinde çalışırken yaptığım değişikliklerin yayınlanan web sitesinde görünmediğini fark ettim. GitHub üzerindeki dosyalarım güncel olmasına rağmen sitede bazı değişiklikler görünmüyordu ve bazı yazılar açılmıyordu."
+      },
+      {
+        "baslik": "Sorunu Nasıl Fark Ettim?",
+        "metin": "GitHub’a değişiklikleri gönderdikten sonra yayınlanan blogu açıp kontrol ettim. Son değişiklikleri göremeyince GitHub’daki dosyaları ve Vercel’deki yayınları karşılaştırmaya başladım."
+      },
+      {
+        "baslik": "Sorunu Nasıl Çözdüm?",
+        "metin": "Vercel’deki yayınlama işlemlerini inceleyerek çalışan site sürümünü buldum ve siteyi tekrar kontrol ettim. Sonunda blog sitemin açıldığını ve çalıştığını gördüm."
+      },
+      {
+        "baslik": "Sonuç",
+        "metin": "Bu deneyim, GitHub’a kod göndermenin web sitesinin yayınlandığını tek başına göstermediğini öğretti. Yayınlanan sitenin güncelliğini ayrıca kontrol etmenin ve karşılaşılan hataları adım adım incelemenin önemini anladım."
+      }
+    ]
   }
 ]

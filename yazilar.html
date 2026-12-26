@@ -29,6 +29,7 @@
     <a href="index.html">Ana Sayfa</a>
     <a href="ybs.html">YBS</a>
     <a href="yazilar.html" aria-current="page">Yazılar</a>
+    <a href="projeler.html">Projeler</a>
     <a href="hakkimda.html">Ben Kimim?</a>
     <button id="theme-toggle" type="button" aria-pressed="false">🌙 Karanlık Mod</button>
 </div>
@@ -52,8 +53,17 @@
 
         <div class="yazi-filtreleri" role="group" aria-label="Yazıları etikete göre filtrele"></div>
 
+        <div class="yazi-siralama">
+            <label for="yazi-siralama">Yazıları sırala:</label>
+            <select id="yazi-siralama">
+                <option value="yeni">En yeni</option>
+                <option value="eski">En eski</option>
+                <option value="baslik">Başlığa göre</option>
+            </select>
+        </div>
+
         <section class="yazi-listesi" aria-label="Blog yazıları">
-            <label for="arama">Yazılarda ara :</label>
+            <label for="arama">Yazılarda ara</label>
             <input type="search" id="arama" placeholder="Yazıları ara...">
             <p id="arama-sonucu" role="status" aria-live="polite" hidden>Seçiminizle eşleşen yazı bulunamadı.</p>
 
